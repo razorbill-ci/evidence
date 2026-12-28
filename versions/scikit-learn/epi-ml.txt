@@ -1,0 +1,6 @@
+Difference between the two environments, then the main packages they share:
+36c36
+< scikit-learn==1.3.2
+---
+> scikit-learn==1.4.2
+joblib==1.3.2 numpy==1.22.3 pandas==1.4.1 scipy==1.8.0 

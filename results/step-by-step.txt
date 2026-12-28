@@ -1,0 +1,136 @@
+## 04 {'numbers': 231, 'varies': 0} | breaks at step-36 2024-02-08: TypeError: agg function failed [how->mean,dtype->object]
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 error TypeError: agg function failed [how->mean,dtype->object]
+## 07 {'numbers': 210, 'varies': 0} | breaks at step-18 2023-04-28: AttributeError: 'DataFrame' object has no attribute 'append'
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 error AttributeError: 'DataFrame' object has no attribute 'append'
+## 08 {'numbers': 155, 'varies': 0} | breaks at step-18 2024-08-23: AttributeError: module 'numpy' has no attribute 'product'
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 error AttributeError: module 'numpy' has no attribute 'product'
+## 09 {'numbers': 630, 'varies': 0} | breaks at step-6 2023-09-23: ModuleNotFoundError: No module named 'pkg_resources'
+   step-6 error ModuleNotFoundError: No module named 'pkg_resources'
+## 10 {'numbers': 1, 'varies': 0} | breaks at step-6 2022-07-10: AttributeError: 'GradientBoostingClassifier' object has no attribute '_loss'
+   step-6 error AttributeError: 'GradientBoostingClassifier' object has no attribute '_loss'
+## 11 {'numbers': 321, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 moved 0 last digits 0 form [] new runs differ 0
+   step-newest moved 0 last digits 0 form [] new runs differ 0
+## 12 no old version to compare with | old version doesn't run: error OptionError: 'Pattern matched multiple keys'
+## 13 {'numbers': 0, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 moved 0 last digits 0 form [] new runs differ 0
+   step-newest moved 0 last digits 0 form [] new runs differ 0
+## 14 {'numbers': 1144, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 65 last digits 130 form [] new runs differ 0
+       cell 2, number 9: 3.0268322315729028e-12 -> 4.616982173432379e-12 (0.34)
+       cell 2, number 12: 3.0268322315729028e-12 -> 4.616982173432379e-12 (0.34)
+       cell 3, number 9: 6.18525434792115e-12 -> 2.208979797240253e-12 (0.64)
+   step-18 moved 65 last digits 130 form [] new runs differ 0
+       cell 2, number 9: 3.0268322315729028e-12 -> 4.616982173432379e-12 (0.34)
+       cell 2, number 12: 3.0268322315729028e-12 -> 4.616982173432379e-12 (0.34)
+       cell 3, number 9: 6.18525434792115e-12 -> 2.208979797240253e-12 (0.64)
+   step-24 moved 65 last digits 130 form [] new runs differ 0
+       cell 2, number 9: 3.0268322315729028e-12 -> 4.616982173432379e-12 (0.34)
+       cell 2, number 12: 3.0268322315729028e-12 -> 4.616982173432379e-12 (0.34)
+       cell 3, number 9: 6.18525434792115e-12 -> 2.208979797240253e-12 (0.64)
+   step-36 moved 65 last digits 130 form [] new runs differ 0
+       cell 2, number 9: 3.0268322315729028e-12 -> 7.995595758570839e-13 (0.74)
+       cell 2, number 12: 3.0268322315729028e-12 -> 7.995595758570839e-13 (0.74)
+       cell 3, number 9: 6.18525434792115e-12 -> 3.2823376142966724e-12 (0.47)
+   step-newest moved 65 last digits 130 form [] new runs differ 0
+       cell 2, number 9: 3.0268322315729028e-12 -> 7.995595758570839e-13 (0.74)
+       cell 2, number 12: 3.0268322315729028e-12 -> 7.995595758570839e-13 (0.74)
+       cell 3, number 9: 6.18525434792115e-12 -> 3.2823376142966724e-12 (0.47)
+## 15 {'numbers': 0, 'varies': 0} | breaks at step-12 2023-07-23: TypeError: unsupported operand type(s) for +: 'float' and 'str'
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 error TypeError: unsupported operand type(s) for +: 'float' and 'str'
+## 16 {'numbers': 29, 'varies': 0} | breaks at step-12 2024-02-15: ValueError: Unable to determine Axes to steal space for Colorbar. Either provide the *cax* argument to use as the Axes for the Colorbar, provide the *ax* argument to steal space from it, or add *mappa
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 error ent to use as the Axes for the Colorbar, provide the *ax* argument to steal space from it, or add *mappable* to an Axes.
+## 17 {'numbers': 34, 'varies': 6} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 1 form [] new runs differ 0
+   step-24 moved 0 last digits 1 form [] new runs differ 0
+   step-36 moved 0 last digits 1 form [] new runs differ 0
+   step-newest moved 0 last digits 1 form [] new runs differ 0
+## 18 no old version to compare with | old version doesn't run: error ModuleNotFoundError: No module named 'sklearn'
+## 19 {'numbers': 643, 'varies': 0} | breaks at step-12 2023-12-20: ValueError: Invalid RGBA argument: 'c8c2be'
+   step-6 moved 0 last digits 0 form [3, 7, 15] new runs differ 0
+   step-12 error ValueError: Invalid RGBA argument: 'c8c2be'
+## 20 no old version to compare with | old version doesn't install: package, consider adding `Cython` to its `build-system.requires`.       Otherwise, either add it to your `pyproject.toml` under:        [tool.uv.extra-build-dependencies]       pot = ["Cython"]        
+## 21 {'numbers': 744, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [17, 36] new runs differ 0
+   step-12 moved 0 last digits 0 form [17, 36] new runs differ 0
+   step-18 moved 0 last digits 0 form [17, 36] new runs differ 0
+   step-24 moved 0 last digits 0 form [17, 36] new runs differ 0
+   step-36 moved 0 last digits 0 form [17, 36] new runs differ 0
+   step-newest moved 0 last digits 0 form [17, 36] new runs differ 0
+## 22 {'numbers': 56, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 moved 0 last digits 0 form [] new runs differ 0
+   step-newest moved 0 last digits 0 form [] new runs differ 0
+## 23 {'numbers': 111, 'varies': 2} | breaks at step-6 2023-09-16: AttributeError: module 'numpy' has no attribute 'str'. `np.str` was a deprecated alias for the builtin `str`. To avoid this error in existing code, use `str` by itself. Doing this will not modify any b
+   step-6 error ails and guidance see the original release note at:
+    https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+## 24 {'numbers': 507, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [8, 9] new runs differ 0
+   step-18 moved 0 last digits 0 form [8, 9] new runs differ 0
+   step-24 moved 0 last digits 0 form [8, 9] new runs differ 0
+   step-36 moved 0 last digits 0 form [8, 9] new runs differ 0
+   step-newest moved 0 last digits 0 form [8, 9] new runs differ 0
+## 25 {'numbers': 33, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 moved 0 last digits 0 form [] new runs differ 0
+   step-newest moved 0 last digits 0 form [] new runs differ 0
+## 26 {'numbers': 338, 'varies': 0} | breaks at step-18 2023-09-04: TypeError: unsupported operand type(s) for +: 'int' and 'str'
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 error TypeError: unsupported operand type(s) for +: 'int' and 'str'
+## 27 {'numbers': 165, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [6] new runs differ 0
+   step-24 moved 0 last digits 0 form [6] new runs differ 0
+   step-36 moved 0 last digits 0 form [6] new runs differ 0
+   step-newest moved 0 last digits 0 form [6] new runs differ 0
+## 28 {'numbers': 74, 'varies': 40} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 moved 0 last digits 0 form [] new runs differ 0
+   step-newest moved 0 last digits 0 form [] new runs differ 0
+## 29 {'numbers': 6, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 1 form [] new runs differ 0
+   step-24 moved 0 last digits 1 form [] new runs differ 0
+   step-36 moved 0 last digits 1 form [] new runs differ 0
+   step-newest moved 0 last digits 1 form [] new runs differ 0
+## 30 {'numbers': 168, 'varies': 0} | ran with every step
+   step-6 moved 0 last digits 0 form [] new runs differ 0
+   step-12 moved 0 last digits 0 form [] new runs differ 0
+   step-18 moved 0 last digits 0 form [] new runs differ 0
+   step-24 moved 0 last digits 0 form [] new runs differ 0
+   step-36 moved 0 last digits 0 form [] new runs differ 0
+   step-newest moved 0 last digits 0 form [] new runs differ 0

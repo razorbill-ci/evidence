@@ -1,0 +1,2 @@
+pandas 2.3.3, Python 3.12.12: groups A 2, B 1, C 0. Average per category 1.0. FutureWarning about the default of observed.
+pandas 3.0.0, Python 3.12.12: groups A 2, B 1. Average per category 1.5. No warning.

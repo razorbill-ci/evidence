@@ -1,0 +1,42 @@
+01 self compared 0 varies 0 moved [] form [] unsteady [2] every digit the same in all runs: True
+01 numpy2 ['error', 'error', 'error'] ImportError: numpy.core.multiarray failed to import
+01 numpy1 compared 0 varies 0 moved [] form [] unsteady [2] every digit the same in all runs: True
+01 all compared 0 varies 0 moved [] form [] unsteady [2] every digit the same in all runs: True
+02 old version: dead kernel
+03 old version: not installed
+04 self compared 231 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+04 numpy2 ['error', 'error', 'error'] ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 f
+04 numpy1 compared 231 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+04 all ['error', 'error', 'error'] TypeError: agg function failed [how->mean,dtype->object]
+05 self compared 0 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+05 numpy2 ['error', 'error', 'error'] ImportError: numpy.core.multiarray failed to import
+05 numpy1 compared 0 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+05 all compared 0 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+06 self compared 7 varies 5 moved [(18, 0.0028), (18, 0.031)] form [] unsteady [] every digit the same in all runs: False
+06 numpy2 ['error', 'error', 'error'] ImportError: numpy.core.multiarray failed to import
+06 numpy1 compared 7 varies 5 moved [(12, 0.4473), (18, 0.0073), (18, 0.0762)] form [] unsteady [] every digit the same in all runs: False
+06 all compared 7 varies 5 moved [(18, 0.003), (18, 0.0345), (20, 0.0011)] form [] unsteady [] every digit the same in all runs: False
+07 self compared 210 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+07 numpy2 ['error', 'error', 'error'] ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 f
+07 numpy1 compared 210 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+07 all ['error', 'error', 'error'] AttributeError: 'DataFrame' object has no attribute 'append'
+08 self compared 155 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+08 numpy2 ['error', 'error', 'error'] ImportError: numpy.core.multiarray failed to import
+08 numpy1 compared 155 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+08 all ['error', 'error', 'error'] AttributeError: module 'numpy' has no attribute 'product'
+09 self compared 630 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+09 numpy2 ['error', 'error', 'error'] ImportError: numpy.core.multiarray failed to import
+09 numpy1 compared 630 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+09 all ['error', 'error', 'error'] ModuleNotFoundError: No module named 'pkg_resources'
+10 self compared 1 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+10 numpy2 ['error', 'error', 'error'] ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 f
+10 numpy1 compared 1 varies 0 moved [] form [] unsteady [] every digit the same in all runs: True
+10 all ['error', 'error', 'error'] ImportError: cannot import name 'interp' from 'scipy' (/work/env-all/lib/python3.9/site-packages/scipy/__init_
+
+Taken out by hand:
+01 5 [(2, '\x1b[33mWARNING: Retrying (Retry(total=0, connect=None, read=None, redire'), (2, '\x1b[33mWARNING: Retrying (Retry(total=1, connect=None, read=None, redire'), (2, '\x1b[33mWARNING: Retrying (Retry(total=2, connect=None, read=None, redire'), (2, '\x1b[33mWARNING: Retrying (Retry(total=3, connect=None, read=None, redire'), (2, '\x1b[33mWARNING: Retrying (Retry(total=4, connect=None, read=None, redire')]
+02 1 [(7, '  0%|          | 0/10 [00:00<?, ?it/s]')]
+05 2 [(11, '<Figure size 691.2x518.4 with 1 Axes>'), (11, '<Figure size 960x720 with 1 Axes>')]
+06 13 [(13, "Text(0, 0.5, 'Posterior probability')"), (13, '<Figure size 1080x648 with 1 Axes>'), (13, '<Figure size 1500x900 with 1 Axes>'), (14, "Text(0, 0.5, 'Parameter value')"), (14, '<Figure size 1080x648 with 1 Axes>'), (14, '<Figure size 1500x900 with 1 Axes>'), (16, "<Axes: xlabel='Parameter value', ylabel='Density/Frequency'>"), (16, "<AxesSubplot:xlabel='Parameter value', ylabel='Density/Frequency'>"), (16, '<Figure size 1080x648 with 1 Axes>')]
+08 7 [(10, "<Axes: ylabel='K=11'>"), (10, '<Figure size 1400x200 with 1 Axes>'), (11, "<Axes: ylabel='K=11'>"), (11, '<Figure size 4200x600 with 1 Axes>'), (12, '<Figure size 4200x600 with 1 Axes>'), (9, "<Axes: ylabel='K=11'>"), (9, '<Figure size 4200x600 with 1 Axes>')]
+09 1 [(1, 'pyLabFEA version 4.3')]

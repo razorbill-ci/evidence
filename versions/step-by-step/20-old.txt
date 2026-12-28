@@ -1,0 +1,26 @@
+          self.run_setup()
+        File
+      "/store/builds-v0/.tmpYiQAzH/lib/python3.9/site-packages/setuptools/build_meta.py",
+      line 258, in run_setup
+          super(_BuildMetaLegacyBackend,
+        File
+      "/store/builds-v0/.tmpYiQAzH/lib/python3.9/site-packages/setuptools/build_meta.py",
+      line 150, in run_setup
+          exec(compile(code, __file__, 'exec'), locals())
+        File "setup.py", line 7, in <module>
+          from Cython.Build import cythonize
+      ModuleNotFoundError: No module named 'Cython'
+
+      hint: This error likely indicates that `pot@0.7.0` depends on `Cython`,
+      but doesn't declare it as a build dependency. If `pot` is a first-party
+      package, consider adding `Cython` to its `build-system.requires`.
+      Otherwise, either add it to your `pyproject.toml` under:
+
+      [tool.uv.extra-build-dependencies]
+      pot = ["Cython"]
+
+      or `uv pip install Cython` into the environment and re-run with
+      `--no-build-isolation`.
+  help: `pot` (v0.7.0) was included because `novosparc` (v0.0.0) depends on
+        `pot`
+FAILED install

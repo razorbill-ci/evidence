@@ -1,0 +1,49 @@
+{
+ "peptide": {
+  "id": "6222",
+  "repo": "yshen25/EPI_ML",
+  "commit": "edfb6a595f6452ccf8acf1d36cec06234491fae2",
+  "book": "ML_pipeline.ipynb",
+  "day": "2022-03-30",
+  "folders": "/ML_pipeline.ipynb /dataset.csv",
+  "packages": "pandas matplotlib seaborn imbalanced-learn",
+  "pins": "imbalanced-learn==0.12.0"
+ },
+ "protein": {
+  "id": "19670",
+  "repo": "basantab/NTF2Analysis",
+  "commit": "a0351f2aa46e392c8a27dfa35264673c13e24d35",
+  "book": "Exp2_selection/Clustering_designs_Kmeans_fold_features.ipynb",
+  "day": "2022-06-26",
+  "folders": "/Exp2_selection/*.csv /Exp2_selection/*.list /Exp2_selection/Clustering*",
+  "packages": "pandas matplotlib seaborn scipy"
+ },
+ "clips": {
+  "id": "23070",
+  "repo": "severin-lemaignan/pinsoro-kinematics-study",
+  "commit": "1743115ba9751da9f0be5a02054c093c1a8ffeeb",
+  "book": "analysis/analyses_notebook.ipynb",
+  "day": "2021-05-01",
+  "folders": "/analysis/ /fulldata.csv /*.csv",
+  "packages": "pandas matplotlib seaborn scipy krippendorff factor_analyzer==0.2.3 jinja2",
+  "keep": [
+   2,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   14,
+   16,
+   46,
+   48,
+   52,
+   54,
+   56,
+   58,
+   59,
+   61
+  ]
+ }
+}

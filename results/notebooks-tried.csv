@@ -1,0 +1,31 @@
+number,repository,notebook,commit,group
+1,icb-dcm/pyabc,doc/examples/data_plots.ipynb,7d9c1098991d7859f37a013e5fe7bce9e475cf8e,first ten
+2,JonathanShor/DoubletDetection,tests/notebooks/PBMC_10k_vignette.ipynb,420387a013a11e511d3f8d7516d23d775fb5fff7,first ten
+3,sissa-data-science/DADApy,examples/notebook_on_intrinsicdim_densityest_clustering.ipynb,c558534d8410d3c8d2eb6caf61277d616769103f,first ten
+4,EnJunChoong/MBTI_JP_Prediction,SourceCode/Results.ipynb,dbea49ea0da86c2863a1ac4f7aa40b58a30f55fb,first ten; also in the 25
+5,Benjamin-Lee/deep-rules,content/images/overfitting.ipynb,e1e5e5085a852d4de7102418137f812ea9f38aec,first ten
+6,Boussau/Notebooks,Notebooks/Metropolis MCMC for coin fairness inference.ipynb,5dc6da846f576452ef916017b131c7770e653238,first ten
+7,vasdam/Parts_characterisation,Jupyter notebooks and Data/Normalization.ipynb,7f2214e7126669aaf029b18973440917aa621ed5,first ten; also in the 25
+8,ShujiaHuang/geneview,docs/tutorial/admixture.ipynb,0ba70082f2e4e6b64abddff093fe5c074f952dc5,first ten; also in the 25
+9,AHartmaier/pyLabFEA,notebooks/pyLabFEA_Homogenization.ipynb,86fe81b3493cfbf0d8e50e84bf062fc1b2169947,first ten; also in the 25
+10,AnnaBonkhoff/Predict_severe_complications_after_stroke,Trained_models/QSNWD_masseffect_GBC_load_trained_model_new_predictions.ipynb,e35cf8f9133669928ffad95781d5d9c5ec4b5171,first ten; also in the 25
+11,eclipse/xacc,docs/noise-model/Noise_Json.ipynb,96943c9db9947e13edced466a4564843380e9cdf,the 25
+12,jaksticks/NOW_codes,radius500/notebooks/2. cleanDataFrame.ipynb,d8620dabf1e6418505857a5c655bf80eeb4d90d8,the 25
+13,zyliu-OU/McCall-Lab,03172021/boxplot/automatically-boxplot/one-section-boxplot/boxplot-LA.ipynb,fb972cbf55f65c69b482148105de7d7a417a878a,the 25
+14,sankyoh/Tokyo2020_COVID19,anRegWt_SCM2.ipynb,d832eae34f566b9a919457f90ea928a78c780e42,the 25
+15,tobiasvonderhaar/polysomes,Supp Figure 5.ipynb,58aa82811ecd197410edc1d3d8fcc42e44089d98,the 25
+16,IGGoncalves/PhysiCOOL,examples/interactive-toy-model.ipynb,1799ee7cff854e1b32ff6a239604c1b3cfb68dfe,the 25
+17,imaginationdykim/2022.CC,Channel_Capacity.ipynb,9f9def67f6ce522bee1f3b0864bd7111214df18a,the 25
+18,Gardner-BinfLab/SoDoPE_paper_2020,Data_cleanup.ipynb,c28f26d94aa6285ff08270709fc8a95806ddb1db,the 25
+19,mlcotten13/SARS-CoV-2_spike_charge,Figure4ABC_229E_OC43_MERS_Spike_charge.ipynb,6c6b9c24132875ff6eecd39ce4822a91286f4388,the 25
+20,rajewsky-lab/novosparc,reconstruct_drosophila_embryo_tutorial.ipynb,cb81fbba57612f37aebf2648c298b6c1e24fdc34,the 25
+21,n-szulc/fingeRNAt-supplementary,RNA_ligands_interactions_stats/Pipeline.ipynb,c5fb7566bd1f6e18c632f44626debe61c207d5b7,the 25
+22,artiste-qb-net/qubiter,qubiter/jupyter_notebooks/Fedortchenko-paper.ipynb,a2db36fddc1d765d1520d5bfb734d9c97049bb5a,the 25
+23,debbiemarkslab/evcouplings,notebooks/alignment_analysis.ipynb,af27842c5fc72c291831261c9a19849a3e313efd,the 25
+24,carpentries-incubator/ml4bio-workshop,illustration.ipynb,facb4aa6c2a5b44a9ab8cbf4877738b9de78f0a5,the 25
+25,Fluorescence-Tools/FRETlines,FRETlines_animated.ipynb,e099b1acfd5a9e4e5fa952ae8e8e6a3fdd720e30,the 25
+26,georgiarichards/CatalogueofOpioids,OxCatOps.ipynb,47fa713e7154d5ee9a8fd3321ddd7d08872661a0,the 25
+27,ammarcsj/ecoli_survival_scoring,code/calculate_survival_scores/02_write_carls_table.ipynb,66aa6e4aee24b1064ec10165c43295b975e6ad6b,the 25
+28,mdjaffardjy/Reuse_in_processes,notebook/group_patterns_proc.ipynb,ea61197386d51e9aa3ef189419c6915d8ff211bb,the 25
+29,biavillasboas/BroadbandSpectrum,notebooks/slant_angle.ipynb,32bc7da0752f28aa8a7220b2fbe8ddafe371b701,the 25
+30,fides-dev/fides,examples/Minimal.ipynb,23ccc3e1f598270ba93496905d7f7f3ff701ad9c,the 25

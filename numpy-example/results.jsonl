@@ -1,0 +1,15 @@
+{"round": "first", "numpy": "1.26.4", "python": "3.12.12", "seed": 1, "loop_mean": 10.19990730468278, "check_mean": 10.19990730468268, "readings": 2332562}
+{"round": "first", "numpy": "1.26.4", "python": "3.12.12", "seed": 2, "loop_mean": 10.200216725840525, "check_mean": 10.200216725840269, "readings": 2332775}
+{"round": "first", "numpy": "1.26.4", "python": "3.12.12", "seed": 3, "loop_mean": 10.20023846325307, "check_mean": 10.20023846325253, "readings": 2333403}
+{"round": "first", "numpy": "1.26.4", "python": "3.12.12", "seed": 4, "loop_mean": 10.20021865077535, "check_mean": 10.200218650774609, "readings": 2332844}
+{"round": "first", "numpy": "1.26.4", "python": "3.12.12", "seed": 5, "loop_mean": 10.200324059104222, "check_mean": 10.200324059103636, "readings": 2332906}
+{"round": "second", "numpy": "2.5.5", "python": "3.12.12", "seed": 1, "loop_mean": 10.203378677368164, "check_mean": 10.19990730468268, "readings": 2332562}
+{"round": "second", "numpy": "2.5.5", "python": "3.12.12", "seed": 2, "loop_mean": 10.203766822814941, "check_mean": 10.200216725840269, "readings": 2332775}
+{"round": "second", "numpy": "2.5.5", "python": "3.12.12", "seed": 3, "loop_mean": 10.203779220581055, "check_mean": 10.20023846325253, "readings": 2333403}
+{"round": "second", "numpy": "2.5.5", "python": "3.12.12", "seed": 4, "loop_mean": 10.20364761352539, "check_mean": 10.200218650774609, "readings": 2332844}
+{"round": "second", "numpy": "2.5.5", "python": "3.12.12", "seed": 5, "loop_mean": 10.203790664672852, "check_mean": 10.200324059103636, "readings": 2332906}
+{"round": "third", "numpy": "1.26.4", "python": "3.12.12", "seed": 1, "loop_mean": 10.19990730468278, "check_mean": 10.19990730468268, "readings": 2332562}
+{"round": "third", "numpy": "1.26.4", "python": "3.12.12", "seed": 2, "loop_mean": 10.200216725840525, "check_mean": 10.200216725840269, "readings": 2332775}
+{"round": "third", "numpy": "1.26.4", "python": "3.12.12", "seed": 3, "loop_mean": 10.20023846325307, "check_mean": 10.20023846325253, "readings": 2333403}
+{"round": "third", "numpy": "1.26.4", "python": "3.12.12", "seed": 4, "loop_mean": 10.20021865077535, "check_mean": 10.200218650774609, "readings": 2332844}
+{"round": "third", "numpy": "1.26.4", "python": "3.12.12", "seed": 5, "loop_mean": 10.200324059104222, "check_mean": 10.200324059103636, "readings": 2332906}

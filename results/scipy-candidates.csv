@@ -1,0 +1,39 @@
+repository,commit,notebook,result
+bioinformatics-polito/PhyliCS_usage,1c253bc2de6260a5d21d6e9699297c9b4c64620e,synth.ipynb,repeated
+chauedwin/NumerosityHDDM,c0afed7b7d65811a241ae0f96c5ee1d1adba208f,NumerosityHDDM.ipynb,"not tried, 0 of 1 files there"
+SwissTPH/TBRU_RIFcost,8aab72ef119890320cf86e0fe8137be5bf2117e7,notebooks/2_ATR_identifying_correlates_of_RpoB_cost.ipynb,"not tried, 0 of 6 files there"
+celiamtnez/snRNA-seq2_young,4b63fc099c9b5ea08059ba47722bd03be2a7eb04,Analysis_pipeline_snRNAseq2.ipynb,"not tried, 14 of 18 files there"
+celiamtnez/snRNA-seq2_young,4b63fc099c9b5ea08059ba47722bd03be2a7eb04,initial_submission/analysis_pipeline_snRNA-seq2_young_nuclei.ipynb,"not tried, 2 of 8 files there"
+triasteran/nonAUG_manuscript,9547f47915db7645f15a653a44c909c974af7652,jupyter_notebooks/revision_code/2_extended_top_5000_RiboSET.ipynb,"not tried, 0 of 13 files there"
+katarinabraun/SARSCoV2_transmission_in_domestic_cats,aa4b2aacc7b47aaef2c2bcfc07d1c739e983222b,code/SFS.ipynb,repeated
+chitnislabnih/dallenogare2019,46a3676a58b318bd42a4555910f52e707d2370da,all_and_external_areas_FigS2.ipynb,repeated
+chitnislabnih/dallenogare2019,46a3676a58b318bd42a4555910f52e707d2370da,Length_Histogram_Comparison_Fig6.ipynb,repeated
+Strong-Lab/NTM_Soil,aefb605a139029537bbb0d064e5fcd07a4e96887,scripts/Permuted_Feature_Importances_Soil_Composition_Distributions.ipynb,repeated
+knightlab-analyses/ibd-surgery,6856cafd98a7043349158f4d01c655358f2ee8db,notebooks_metagenomics/2.2 Biobank_Alpha_Diversity -python3.ipynb,"not tried, 4 of 4 files there"
+belteki/transport_HIE,398cd9448e5c98d66cd7b62f0075522b438d0bc0,transport_HIE_for_paper.ipynb,"not tried, 0 of 11 files there"
+extavourlab/hpo_ova_eggL_screen,c46c225e76673d72b107db9adcf2c5d74179c8e9,Notebooks/08_MetaModule_Analysis.ipynb,"not tried, 11 of 13 files there"
+extavourlab/hpo_ova_eggL_screen,c46c225e76673d72b107db9adcf2c5d74179c8e9,Notebooks/03_ROC_curve_analysis_of_network_metrics.ipynb,repeated
+elifesciences-publications/hpo_ova_eggL_screen,c150c2892884368b2f5c774b5eca31bfbd041ee2,Notebooks/08_MetaModule_Analysis.ipynb,copy of another candidate
+elifesciences-publications/hpo_ova_eggL_screen,c150c2892884368b2f5c774b5eca31bfbd041ee2,Notebooks/03_ROC_curve_analysis_of_network_metrics.ipynb,copy of another candidate
+chloepasturel/AnticipatorySPEM,eff7a1258eb6fb7ed3fbfd4cef80e5966c8b05ba,5_Meta_analysis.ipynb,"not tried, 0 of 0 files there"
+ryanmax/wiki-citation-usage,dc627c7f302422c9157c6a3c862a7937e4a340f2,notebooks/populate-page_lengths-table-from-dumps.ipynb,"not tried, 0 of 0 files there"
+elifesciences-publications/wiki-citation-usage,ca08a3bb3c208111f531d1fca5c5f52b3dee2f8e,notebooks/populate-page_lengths-table-from-dumps.ipynb,copy of another candidate
+dpeerlab/lung-development-cancer-progression,0f5ba6cc8b45bf617ced0b7358eeb50acf404e58,NMED2019_Laughney_SCanalyses_edit.ipynb,"not tried, 1 of 4 files there"
+caporaso-lab/autism-fmt1,6423b47cdd488d56266e736f8ed715418f8c8a1d,16S/engraftment.ipynb,"not tried, 0 of 7 files there"
+blab/h5n1-cambodia,115d1411483e0035ffebd46573fac6d9194a5a76,"figures/figure-2a,b,S3-and-SNP-stats.ipynb",repeated
+MembraneEnzymology/smdm,adbe257eca83dd2464350785809b62da29fec5ef,Notebook for figures and data analysis/poles_and_figures.ipynb,"not tried, 2 of 4 files there"
+yyoshiaki/MG_thymoma_Manuscript_2021,c7527504d0d903502b5eba5273ed8ced3946c00e,201123_VIRTUS_1.2.1_kz0.3.ipynb,"not tried, 0 of 3 files there"
+zj-zhang/CHARM-AlternativeSplicing,82ca0a12c602da8e5852ad98dfae4d3bd9a1aeee,notebooks/05-Navy_predictive-model.V2.ipynb,"not tried, 0 of 23 files there"
+zj-zhang/CHARM-AlternativeSplicing,82ca0a12c602da8e5852ad98dfae4d3bd9a1aeee,notebooks/05-Navy_predictive-model-DEG.ipynb,"not tried, 0 of 3 files there"
+engjen/cycIF_Validation,810b1210892a3ff28e6e580e89e5586e702aad9f,OrderOptimization_K154vsK175.ipynb,"not tried, 2 of 8 files there"
+engjen/cycIF_Validation,810b1210892a3ff28e6e580e89e5586e702aad9f,SinglevsCyclic_44290.ipynb,"not tried, 2 of 8 files there"
+UdeS-CoBIUS/G4Conservation,386fb776d7aa4f0055bb4b6a2aeeca23948973ee,scripts/ReviewCorrelation.ipynb,repeated
+UdeS-CoBIUS/G4Conservation,386fb776d7aa4f0055bb4b6a2aeeca23948973ee,scripts/GetFiguresMeanShuff.ipynb,stopped with an error
+UdeS-CoBIUS/G4Conservation,386fb776d7aa4f0055bb4b6a2aeeca23948973ee,scripts/Cas particuliers.ipynb,"not tried, 0 of 5 files there"
+drummondlab/highly-charged-regions-2022,5c1723c94bb88bbac1ea152430d5fd1f8171298d,figures/Figure5.ipynb,"not tried, 3 of 3 files there"
+Gubskiy-Ilya/iaPWI_cells,2995903e1fb62eb2e78af5fd4bff64931c3429a3,Rats_ia-pwi_v1.1.ipynb,"not tried, 0 of 0 files there"
+chrelli/3DDD_social_mouse_tracker,291d2ed90029628dd65db0ce3e8972b721159a15,analysis/EPHYS_02_Automated_PSTH_analysis.ipynb,"not tried, 1 of 9 files there"
+chrelli/3DDD_social_mouse_tracker,291d2ed90029628dd65db0ce3e8972b721159a15,analysis/010_State_space_modeling_and_detection_of_social_events.ipynb,"not tried, 0 of 0 files there"
+jessegmeyerlab/positional-SHAP,477d194cd919e4812f6c4c81b811dcc5f8b4f81f,python/Positional_SHAP_Final.ipynb,"not tried, 6 of 14 files there"
+biocore/wol,ff92d2251c0ea72299a2ead1aecfd748a9acd698,code/notebooks/saturation.ipynb,"not tried, 0 of 0 files there"
+jbloomlab/dms_tools2,4252355fb168fd6c4370bc6f5aafcb571a0dd617,examples/Lee2018/analysis_notebook.ipynb,"not tried, 12 of 35 files there"

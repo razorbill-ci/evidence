@@ -1,0 +1,141 @@
+{
+ "phylics": {
+  "repo": "bioinformatics-polito/PhyliCS_usage",
+  "commit": "1c253bc2de6260a5d21d6e9699297c9b4c64620e",
+  "day": "2021-05-20",
+  "book": "synth.ipynb",
+  "folders": "/synth.ipynb /data/simulations/spatial/**/heterogeneity_scores.csv /data/simulations/metastasis/**/heterogeneity_scores.csv",
+  "packages": "pandas matplotlib seaborn",
+  "id": "15657"
+ },
+ "areas": {
+  "repo": "chitnislabnih/dallenogare2019",
+  "commit": "46a3676a58b318bd42a4555910f52e707d2370da",
+  "id": "18559",
+  "day": "2021-05-01",
+  "book": "all_and_external_areas_FigS2.ipynb",
+  "folders": "/*.csv /*.ipynb",
+  "packages": "pandas matplotlib seaborn"
+ },
+ "lengths": {
+  "repo": "chitnislabnih/dallenogare2019",
+  "commit": "46a3676a58b318bd42a4555910f52e707d2370da",
+  "id": "18563",
+  "day": "2021-05-01",
+  "book": "Length_Histogram_Comparison_Fig6.ipynb",
+  "folders": "/*.csv /*.ipynb",
+  "packages": "pandas matplotlib seaborn"
+ },
+ "soil": {
+  "repo": "Strong-Lab/NTM_Soil",
+  "commit": "aefb605a139029537bbb0d064e5fcd07a4e96887",
+  "id": "18989",
+  "day": "2021-05-01",
+  "book": "scripts/Permuted_Feature_Importances_Soil_Composition_Distributions.ipynb",
+  "folders": "/scripts/ /data/DADA2_Processed/*.xlsx",
+  "packages": "pandas matplotlib seaborn scikit-learn openpyxl xlrd eli5 rfpimp",
+  "keep": [
+   1,
+   3,
+   8,
+   40,
+   41
+  ]
+ },
+ "flu": {
+  "repo": "blab/h5n1-cambodia",
+  "commit": "115d1411483e0035ffebd46573fac6d9194a5a76",
+  "id": "4031",
+  "day": "2021-05-01",
+  "book": "figures/figure-2a,b,S3-and-SNP-stats.ipynb",
+  "folders": "/figures/figure-2a* /data/within-host*",
+  "packages": "pandas biopython",
+  "keep": [
+   1,
+   3,
+   5,
+   6,
+   7,
+   8,
+   39,
+   40,
+   44,
+   47,
+   48,
+   50,
+   52,
+   54,
+   55,
+   57,
+   58,
+   59,
+   60
+  ],
+  "drop_lines": [
+   "import rpy2",
+   "%load_ext rpy2.ipython"
+  ]
+ },
+ "g4": {
+  "repo": "UdeS-CoBIUS/G4Conservation",
+  "commit": "386fb776d7aa4f0055bb4b6a2aeeca23948973ee",
+  "id": "7461",
+  "day": "2021-10-14",
+  "book": "scripts/ReviewCorrelation.ipynb",
+  "folders": "/scripts/ /Results/ /Data/",
+  "packages": "pandas matplotlib seaborn statsmodels",
+  "replace": [
+   "/home/AUTHOR/G4Conservation/",
+   "/tmp/repo/"
+  ],
+  "mkdir": "scripts/FiguresArticle/reviewCorrelation"
+ },
+ "g4b": {
+  "repo": "UdeS-CoBIUS/G4Conservation",
+  "commit": "386fb776d7aa4f0055bb4b6a2aeeca23948973ee",
+  "id": "7462",
+  "day": "2021-10-14",
+  "book": "scripts/GetFiguresMeanShuff.ipynb",
+  "folders": "/scripts/ /Results/ /Data/",
+  "packages": "pandas matplotlib seaborn statsmodels",
+  "replace": [
+   "/home/AUTHOR/G4Conservation/",
+   "/tmp/repo/"
+  ]
+ },
+ "cats": {
+  "repo": "katarinabraun/SARSCoV2_transmission_in_domestic_cats",
+  "commit": "aa4b2aacc7b47aaef2c2bcfc07d1c739e983222b",
+  "id": "17647",
+  "day": "2021-05-01",
+  "book": "code/SFS.ipynb",
+  "folders": "/code/SFS.ipynb /data_derived/cleaned/",
+  "packages": "pandas matplotlib seaborn biopython",
+  "keep": [
+   2,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ],
+  "drop_lines": [
+   "import pysam"
+  ]
+ },
+ "ovary": {
+  "repo": "extavourlab/hpo_ova_eggL_screen",
+  "commit": "c46c225e76673d72b107db9adcf2c5d74179c8e9",
+  "id": "19563",
+  "day": "2021-05-01",
+  "book": "Notebooks/03_ROC_curve_analysis_of_network_metrics.ipynb",
+  "folders": "/Notebooks/03* /Data/ /Results/",
+  "packages": "networkx pandas matplotlib seaborn progressbar scikit-learn",
+  "mkdir": "Results/Figures"
+ }
+}
