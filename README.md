@@ -83,6 +83,6 @@ In the steps that finished, and among the numbers that were the same in all eigh
 
 ## Licences
 
-Texts and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Scripts: [Apache-2.0](LICENSE-CODE.txt). The scripts are the ones that we used, written for one computer and one day. To run them again, change the paths and the fixed stopping times in `drive.py` and `steps3.py`. The scripts that set up the packages are in [scripts/steps](scripts/steps).
+Texts and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Scripts: [Apache-2.0](LICENSE-CODE.txt). The scripts are the ones that we used, written for one computer and one day. To run them again, change the paths and the fixed stopping times in `drive.py` and `steps3.py`. The scripts that set up the packages are in [scripts/steps](scripts/steps). The search scripts also need the study's public tables and the notebooks themselves. `fetch_all.py` and `fetch_scipy.py` download the notebooks, and [scan2.json](scripts/scan2.json) holds what the search found. We left out the error messages of the study's own runs.
 
 If you wrote one of these notebooks and something here is wrong or unclear, please open an issue.
